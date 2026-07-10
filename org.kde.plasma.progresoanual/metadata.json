@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Victor Conejo"
+            }
+        ],
+        "Category": "Date and Time",
+        "Description": "Muestra el porcentaje del año que ha transcurrido",
+        "Icon": "view-calendar",
+        "Id": "org.kde.plasma.progresoanual",
+        "Name": "Progreso del Año",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

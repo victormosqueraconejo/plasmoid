@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+    <kcfgfile name=""/>
+    <group name="General">
+        <entry name="anioInicio" type="Int">
+            <label>Año de inicio</label>
+            <default>2026</default>
+        </entry>
+        <entry name="mesInicio" type="Int">
+            <label>Mes de inicio</label>
+            <default>7</default>
+        </entry>
+        <entry name="diaInicio" type="Int">
+            <label>Día de inicio</label>
+            <default>9</default>
+        </entry>
+        <entry name="anioObjetivo" type="Int">
+            <label>Año objetivo</label>
+            <default>2026</default>
+        </entry>
+        <entry name="mesObjetivo" type="Int">
+            <label>Mes objetivo</label>
+            <default>12</default>
+        </entry>
+        <entry name="diaObjetivo" type="Int">
+            <label>Día objetivo</label>
+            <default>31</default>
+        </entry>
+    </group>
+</kcfg>
